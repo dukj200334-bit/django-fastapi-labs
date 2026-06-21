@@ -1,0 +1,4 @@
+WARNING 2026-06-21 14:25:40,424 simulate_logging This is a warning message.
+ERROR 2026-06-21 14:25:40,424 simulate_logging This is an error message.
+WARNING 2026-06-21 14:25:40,424 simulate_logging Homepage was accessed at 2026-06-21 14:25:40.424901 hours!
+WARNING 2026-06-21 14:25:40,424 simulate_logging Homepage was accessed at 2026-06-21 14:25:40.424951 hours!
